@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Embedded Power BI Report</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden; /* Hides scrollbars if content exactly fits */
+        }
+        iframe {
+            width: 100%;
+            height: 100vh; /* 100% of the viewport height */
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <iframe title="GETC 2025 report" 
+            src="https://app.powerbi.com/reportEmbed?reportId=b71a08bf-6469-40d3-af98-96cfb00389ef&autoAuth=true&ctid=d92553b7-0229-4422-bf53-ef406359eb4d" 
+            frameborder="0" 
+            allowFullScreen="true">
+    </iframe>
+</body>
+</html>
